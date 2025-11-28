@@ -1,0 +1,252 @@
+!DOCTYPE html
+html lang=ar dir=rtl class=scroll-smooth
+head
+    meta charset=UTF-8
+    meta name=viewport content=width=device-width, initial-scale=1.0
+    titleLyūma  ليوما - Version Pourpre Final V4title
+    script src=httpscdn.tailwindcss.comscript
+    link href=httpsfonts.googleapis.comcss2family=Montserratwght@400;600;700&family=Noto+Kufi+Arabicwght@400;700;900&family=Amiriwght@400;700&display=swap rel=stylesheet
+    
+    script
+        tailwind.config = {
+            theme {
+                extend {
+                    colors {
+                        imperial '#1E0A24',       Pourpre Profond 
+                        imperialLight '#3C1A45',  Pourpre Clair 
+                        djanetRed '#D9381E',
+                        djanetGold '#F0A500',
+                        blancPierre '#F9F7F2',
+                        vibrantPurple '#7c3aed',
+                    },
+                    fontFamily {
+                        kufi ['Noto Kufi Arabic', 'sans-serif'],
+                        montserrat ['Montserrat', 'sans-serif'],
+                        amiri ['Amiri', 'serif'],
+                    },
+                    backgroundImage {
+                        'gradient-djanet' 'linear-gradient(135deg, #D9381E 0%, #E86C1F 50%, #F0A500 100%)',
+                    }
+                }
+            }
+        }
+    script
+    style
+        -webkit-scrollbar { width 8px; }
+        -webkit-scrollbar-track { background #1E0A24; }
+        -webkit-scrollbar-thumb { background #3C1A45; border-radius 4px; }
+        -webkit-scrollbar-thumbhover { background #D9381E; }
+        
+        .video-cardhover .play-btn { transform scale(1.1); }
+        .video-cardhover .thumbnail { opacity 0.7; }
+        .service-card { transition transform 0.3s ease; }
+        .service-cardhover { transform translateY(-5px); }
+    style
+head
+body class=bg-imperial text-blancPierre font-montserrat selectionbg-djanetRed selectiontext-white
+
+    !-- NAVBAR --
+    nav class=fixed w-full z-50 bg-imperial90 backdrop-blur-md border-b border-white10
+        div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8
+            div class=flex items-center justify-between h-20
+                !-- CTA (Gauche dans le code, apparaîtra à Droite en RTL) --
+                div class=hidden mdblock
+                    button class=bg-white10 hoverbg-gradient-djanet text-white px-6 py-2 rounded-full font-kufi text-sm font-bold transition duration-300 border border-white20 hoverborder-transparent
+                        تبعونا هنا
+                    button
+                div
+
+                !-- Menu Desktop --
+                div class=hidden mdblock
+                    !-- Modification de l'ordre  Politique en premier --
+                    div class=flex items-baseline space-x-6 space-x-reverse
+                        a href=# class=font-kufi text-white hovertext-djanetGold px-3 py-2 rounded-md text-sm font-medium transitionپوليتيكa
+                        a href=# class=font-kufi text-gray-300 hovertext-djanetGold px-3 py-2 rounded-md text-sm font-medium transitionاقتصادa
+                        a href=# class=font-kufi text-gray-300 hovertext-djanetGold px-3 py-2 rounded-md text-sm font-medium transitionسپورa
+                        a href=# class=font-kufi text-gray-300 hovertext-djanetGold px-3 py-2 rounded-md text-sm font-medium transitionمجتمعa
+                        a href=# class=font-kufi text-gray-300 hovertext-djanetGold px-3 py-2 rounded-md text-sm font-medium transitionتقافةa
+                        a href=# class=font-kufi text-gray-300 hovertext-djanetGold px-3 py-2 rounded-md text-sm font-medium transitionتيكنولوجيa
+                    div
+                div
+
+                !-- Logo (Droite dans le code, apparaîtra à Gauche en RTL) --
+                div class=flex-shrink-0 flex items-center gap-3
+                    span class=font-kufi font-bold text-2xl tracking-wide text-whiteليوماspan
+                    div class=w-10 h-10 rounded-full bg-gradient-djanet flex items-center justify-center shadow-lg shadow-djanetRed20
+                        span class=font-kufi font-black text-white text-lg pb-1لspan
+                    div
+                div
+            div
+        div
+    nav
+
+    !-- HERO SECTION --
+    div class=relative pt-32 pb-12 px-4 smpx-6 lgpx-8 max-w-7xl mx-auto
+        div class=grid grid-cols-1 lggrid-cols-2 gap-12 items-center
+            !-- Texte --
+            div class=order-2 lgorder-1 space-y-6
+                span class=inline-block px-3 py-1 rounded-full bg-djanetRed20 text-djanetGold text-xs font-bold font-kufi border border-djanetRed30
+                    🔴 الجديد تاع ليوما
+                span
+                h1 class=text-4xl mdtext-6xl font-kufi font-black leading-tight text-white
+                    الذهب المنسي br
+                    span class=text-transparent bg-clip-text bg-gradient-djanetفي الصحراءspan
+                h1
+                p class=text-lg text-gray-400 font-amiri leading-relaxed max-w-xl
+                    علاش التمر الجزائري يتباع برا و حنا ما نستفادوش منو؟ تحقيق حصري في قلب الواحات يكشف خبايا التصدير.
+                p
+            div
+            
+            !-- Vidéo Preview --
+            div class=order-1 lgorder-2 relative video-card group cursor-pointer
+                div class=absolute -inset-1 bg-gradient-djanet rounded-2xl blur opacity-30 group-hoveropacity-60 transition duration-500div
+                div class=relative aspect-video bg-imperialLight rounded-xl overflow-hidden shadow-2xl border border-white10
+                    div class=thumbnail absolute inset-0 bg-[url('httpsimages.unsplash.comphoto-1547234935-80c7142ee5a5q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center transition duration-500div
+                    div class=absolute inset-0 bg-black40div
+                    div class=play-btn absolute inset-0 flex items-center justify-center transition duration-300
+                        div class=w-20 h-20 bg-white10 backdrop-blur-sm rounded-full flex items-center justify-center border border-white30
+                            svg class=w-8 h-8 text-white ml-1 fill=currentColor viewBox=0 0 20 20path d=M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84zsvg
+                        div
+                    div
+                div
+            div
+        div
+    div
+
+    !-- GRILLE VIDÉOS --
+    div class=max-w-7xl mx-auto px-4 smpx-6 lgpx-8 py-16 border-t border-white5
+        
+        div class=flex justify-center mb-10
+            button class=bg-imperialLight hoverbg-djanetGold hovertext-imperial text-white px-8 py-3 rounded-full font-kufi font-bold text-lg transition duration-300 border border-white10 shadow-lg flex items-center gap-2 group
+                شوف كلش
+                span class=group-hover-translate-x-1 transition-transform←span
+            button
+        div
+
+        div class=grid grid-cols-2 mdgrid-cols-3 lggrid-cols-4 gap-6
+            !-- Video 1 --
+            div class=group cursor-pointer
+                div class=relative aspect-[916] bg-imperialLight rounded-2xl overflow-hidden mb-3 border border-white5 group-hoverborder-djanetRed50 transition shadow-lg
+                    img src=httpsimages.unsplash.comphoto-1589829085413-56de8ae18c73auto=format&fit=crop&q=80 class=w-full h-full object-cover group-hoverscale-105 transition duration-500 alt=Cover
+                    div class=absolute inset-0 bg-gradient-to-t from-imperial via-transparent to-transparent opacity-90div
+                    div class=absolute bottom-4 right-4 left-4
+                        span class=text-xs font-bold text-djanetGold bg-imperial80 px-2 py-1 rounded mb-2 inline-blockاقتصادspan
+                        h3 class=font-kufi font-bold text-lg leading-snug text-whiteالدورو بين البنكة و السكوارh3
+                    div
+                    div class=absolute top-4 left-4 w-8 h-8 bg-black50 backdrop-blur rounded-full flex items-center justify-center
+                        svg class=w-4 h-4 text-white fill=currentColor viewBox=0 0 20 20path d=M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84zsvg
+                    div
+                div
+            div
+            !-- Video 2 --
+            div class=group cursor-pointer
+                div class=relative aspect-[916] bg-imperialLight rounded-2xl overflow-hidden mb-3 border border-white5 group-hoverborder-djanetRed50 transition shadow-lg
+                    img src=httpsimages.unsplash.comphoto-1577962917302-cd874c4e31d2auto=format&fit=crop&q=80 class=w-full h-full object-cover group-hoverscale-105 transition duration-500 alt=Cover
+                    div class=absolute inset-0 bg-gradient-to-t from-imperial via-transparent to-transparent opacity-90div
+                    div class=absolute bottom-4 right-4 left-4
+                        span class=text-xs font-bold text-djanetRed bg-imperial80 px-2 py-1 rounded mb-2 inline-blockتقافةspan
+                        h3 class=font-kufi font-bold text-lg leading-snug text-whiteواش هو الباشادور؟h3
+                    div
+                div
+            div
+            !-- Video 3 --
+            div class=group cursor-pointer
+                div class=relative aspect-[916] bg-imperialLight rounded-2xl overflow-hidden mb-3 border border-white5 group-hoverborder-djanetRed50 transition shadow-lg
+                    img src=httpsimages.unsplash.comphoto-1517457373958-b7bdd4587205auto=format&fit=crop&q=80 class=w-full h-full object-cover group-hoverscale-105 transition duration-500 alt=Cover
+                    div class=absolute inset-0 bg-gradient-to-t from-imperial via-transparent to-transparent opacity-90div
+                    div class=absolute bottom-4 right-4 left-4
+                        span class=text-xs font-bold text-blue-400 bg-imperial80 px-2 py-1 rounded mb-2 inline-blockسپورspan
+                        h3 class=font-kufi font-bold text-lg leading-snug text-whiteالمنتخب الوطني التحدي الجديدh3
+                    div
+                div
+            div
+            !-- Video 4 --
+            div class=group cursor-pointer
+                div class=relative aspect-[916] bg-imperialLight rounded-2xl overflow-hidden mb-3 border border-white5 group-hoverborder-djanetRed50 transition shadow-lg
+                    div class=absolute inset-0 flex items-center justify-center bg-imperialLight
+                        p class=font-kufi text-gray-500Coming Soon...p
+                    div
+                div
+            div
+        div
+    div
+
+    !-- SECTION PRÉSENTATION & PARTENARIATS --
+    section class=py-20 bg-imperialLight20 border-t border-white5
+        div class=max-w-4xl mx-auto px-4 text-center
+            
+            !-- Présentation Média --
+            div class=mb-16
+                div class=flex items-center justify-center gap-3 mb-6
+                    span class=font-kufi font-black text-4xl text-white tracking-wideليوماspan
+                    div class=w-12 h-12 rounded-full bg-gradient-djanet flex items-center justify-center shadow-lg
+                        span class=font-kufi font-black text-white text-2xl pb-1لspan
+                    div
+                div
+                
+                p class=text-xl mdtext-3xl text-blancPierre font-amiri leading-relaxed opacity-90 max-w-2xl mx-auto
+                    ميديا شعبي يحكي بلسان دزيري على حوال و قوال الناس.
+                p
+            div
+
+            !-- Cartes Partenariat (Style Liik) --
+            div class=grid grid-cols-1 mdgrid-cols-2 gap-8 mb-12
+                
+                !-- Carte Média (OrOrange) --
+                div class=service-card bg-djanetGold rounded-3xl p-8 flex flex-col items-center text-center shadow-xl h-full justify-center
+                    h3 class=font-kufi font-black text-3xl text-imperial mb-6ميدياh3
+                    p class=font-montserrat font-bold text-imperial text-lg leading-relaxed
+                        ليوما تخلق، تنتج و توزع محتوى أصلي. نعاونو الماركات باش يهضرو مع الجمهور ديالهم بلغتنا و يشاركو فالهدرة.
+                    p
+                div
+
+                !-- Carte Agence (Pourpre VibrantRouge) --
+                div class=service-card bg-vibrantPurple rounded-3xl p-8 flex flex-col items-center text-center shadow-xl h-full justify-center
+                    h3 class=font-kufi font-black text-3xl text-white mb-6وكالةh3
+                    p class=font-montserrat font-bold text-white text-lg leading-relaxed
+                        ليوما ترافق الماركات فاستراتيجية التواصل ديالهم. حلول إشهارية و إيفينمو على المقاس باش نجاوبو على احتياجاتكم.
+                    p
+                div
+
+            div
+
+            !-- Bouton Contact --
+            div
+                button class=bg-white text-imperial hoverbg-djanetRed hovertext-white px-10 py-4 rounded-full font-kufi font-bold text-lg shadow-lg transition duration-300 transform hover-translate-y-1
+                    اتصلوا بينا
+                button
+            div
+
+        div
+    section
+
+    !-- FOOTER --
+    footer class=bg-imperialLight border-t border-white5 pt-12 pb-8
+        div class=max-w-7xl mx-auto px-4 flex flex-col items-center
+            
+            !-- Social Media Icons --
+            div class=flex items-center gap-6 mb-8
+                !-- Instagram --
+                a href=# class=text-gray-400 hovertext-djanetRed transition transform hoverscale-110
+                    svg class=w-6 h-6 fill=currentColor viewBox=0 0 24 24path d=M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44zsvg
+                a
+                !-- TikTok --
+                a href=# class=text-gray-400 hovertext-djanetRed transition transform hoverscale-110
+                    svg class=w-6 h-6 fill=currentColor viewBox=0 0 24 24path d=M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.35-1.17 1.09-1.07 1.93.03.58.01 1.16.44 1.63.5.56 1.25.96 1.99.96 1.25.04 2.5-.72 2.79-2.02.17-1.3.13-2.58.13-3.9 0-5.83.01-11.66 0-17.49-.07-.01-.32-.01-.48-.01zsvg
+                a
+                !-- Facebook --
+                a href=# class=text-gray-400 hovertext-djanetRed transition transform hoverscale-110
+                    svg class=w-6 h-6 fill=currentColor viewBox=0 0 24 24path d=M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385zsvg
+                a
+                !-- X (Twitter) --
+                a href=# class=text-gray-400 hovertext-djanetRed transition transform hoverscale-110
+                    svg class=w-6 h-6 fill=currentColor viewBox=0 0 24 24path d=M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117zsvg
+                a
+            div
+
+            div class=text-gray-600 text-xs© 2025 Lyūma Media. All rights reserved.div
+        div
+    footer
+
+body
+html
